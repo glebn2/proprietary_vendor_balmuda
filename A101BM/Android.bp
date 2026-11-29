@@ -30898,17 +30898,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "KErrService",
-    owner: "balmuda",
-    apk: "proprietary/vendor/app/KErrService/KErrService.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    soc_specific: true,
-}
-
-android_app_import {
     name: "TimeService",
     owner: "balmuda",
     apk: "proprietary/vendor/app/TimeService/TimeService.apk",
@@ -33816,35 +33805,6 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "initwork",
-    owner: "balmuda",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/initwork",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "ipacm-diag",
     owner: "balmuda",
     target: {
@@ -34188,35 +34148,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "kdiag_common",
-    owner: "balmuda",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/kdiag_common",
-            ],
-            shared_libs: [
-                "libdiag",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libpredtm",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "kdispdiag",
     owner: "balmuda",
     target: {
@@ -34230,61 +34161,6 @@ cc_prebuilt_binary {
                 "libutils",
                 "libcutils",
                 "kclibminui",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "kdmd",
-    owner: "balmuda",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/kdmd",
-            ],
-            shared_libs: [
-                "libdiag",
-                "libcutils",
-                "liblog",
-                "libpredtm",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "kerrd",
-    owner: "balmuda",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/kerrd",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libqalog",
-                "liblog",
                 "libc++",
                 "libc",
                 "libm",
