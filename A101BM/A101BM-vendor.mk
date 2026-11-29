@@ -13,8 +13,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/app/CneApp/oat/arm64/CneApp.vdex:$(TARGET_COPY_OUT_VENDOR)/app/CneApp/oat/arm64/CneApp.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/app/IWlanService/oat/arm64/IWlanService.odex:$(TARGET_COPY_OUT_VENDOR)/app/IWlanService/oat/arm64/IWlanService.odex \
     vendor/balmuda/A101BM/proprietary/vendor/app/IWlanService/oat/arm64/IWlanService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/IWlanService/oat/arm64/IWlanService.vdex \
-    vendor/balmuda/A101BM/proprietary/vendor/app/KErrService/oat/arm64/KErrService.odex:$(TARGET_COPY_OUT_VENDOR)/app/KErrService/oat/arm64/KErrService.odex \
-    vendor/balmuda/A101BM/proprietary/vendor/app/KErrService/oat/arm64/KErrService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/KErrService/oat/arm64/KErrService.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/app/TimeService/oat/arm64/TimeService.odex:$(TARGET_COPY_OUT_VENDOR)/app/TimeService/oat/arm64/TimeService.odex \
     vendor/balmuda/A101BM/proprietary/vendor/app/TimeService/oat/arm64/TimeService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/TimeService/oat/arm64/TimeService.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/app/pasrservice/oat/arm64/pasrservice.odex:$(TARGET_COPY_OUT_VENDOR)/app/pasrservice/oat/arm64/pasrservice.odex \
@@ -158,21 +156,17 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.nfc.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.touch.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.vibrator.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.vibrator.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kdmc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kdmc.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.lito.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.lito.nfc.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.lito.se.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.lito.se.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qdmastats.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qdmastats.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qti.fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.fm.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init_thermal-engine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/initwork.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/initwork.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/ipacm-diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm-diag.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kc_thermal_dynamic_adj.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kc_thermal_dynamic_adj.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kcjlog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kcjlog.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kcrecovery.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kcrecovery.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/kerrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kerrd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/lcdmonitord.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lcdmonitord.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/lkspad.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lkspad.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/logwork.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/logwork.rc \
@@ -1279,7 +1273,6 @@ PRODUCT_PACKAGES += \
     CACertService \
     CneApp \
     IWlanService \
-    KErrService \
     TimeService \
     com.qualcomm.qti.gpudrivers.lito.api30 \
     pasrservice \
@@ -1387,7 +1380,6 @@ PRODUCT_PACKAGES += \
     init.qti.dcvs \
     init.qti.early_init \
     init.qti.qcv \
-    initwork \
     ipacm-diag \
     irsc_util \
     kc_cpufreq_diag \
@@ -1401,10 +1393,7 @@ PRODUCT_PACKAGES += \
     kcpftest_diag \
     kcrecovery \
     kctouch_test \
-    kdiag_common \
     kdispdiag \
-    kdmd \
-    kerrd \
     key_diag \
     kflc_gpio \
     kflcdiag \
