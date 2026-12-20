@@ -128,7 +128,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.3-service.widevine.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service-qti.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.lights-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.lights-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/ccload.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ccload.rc \
@@ -702,7 +701,6 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override.bitra \
     com.qti.chi.override \
     gralloc.lito \
-    lights.lito \
     sound_trigger.primary.lito \
     vendor.kyocera.hardware.display@1.0-impl \
     vendor.kyocera.hardware.kclight@1.0-impl \
@@ -1329,7 +1327,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.keymaster@4.0-service-qti \
     android.hardware.keymaster@4.1-service-qti \
-    android.hardware.lights-service.qti \
     android.hardware.neuralnetworks@1.3-service-qti \
     android.hardware.nfc@1.2-service \
     android.hardware.secure_element@1.2-service \
