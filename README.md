@@ -1,41 +1,35 @@
-# Proprietary files for BALMUDA Phone (A101BM / X01A)
+# Proprietary vendor files for BALMUDA Phone (A101BM / X01A)
 
 **English** | [Русский](#русский)
 
-Blobs from stock firmware 1.280PO.0686.a, extracted with the scripts of
-[android_device_balmuda_A101BM](https://github.com/glebn2/android_device_balmuda_A101BM).
-All files belong to their respective owners.
+Extracted from stock firmware `1.280PO.0686.a` (Android 12) for BALMUDA Phone, to be used with
+[android_device_balmuda_A101BM](https://github.com/glebn2/android_device_balmuda_A101BM) on LineageOS 24.0.
 
-`vendor/lib/libqcodec2_v4l2codec.so` is binary-patched (error codes on resource shortage), see the
+`vendor/lib64/libqc2audio_swcodec.so` and `vendor/lib/libqc2video_codec.so` are binary-patched; see the
 notes of [lineage_balmuda_phone](https://github.com/glebn2/lineage_balmuda_phone).
 
-The main camera files `vendor/lib64/camera/com.qti.sensormodule.sunny_ov48b2qkc.bin` and
-`com.qti.tuned.sunny_ov48b2qkc.bin` are modified: a full-FOV 4000x3000 60 fps sensor mode and video noise
-reduction tuning for 30/60/120 fps video. Photo tuning is unchanged; the 32-bit `vendor/lib/camera` copies are stock.
-The front camera files `com.qti.sensormodule.mcnex_ov8856kc.bin` and `com.qti.tuned.mcnex_ov8856kc.bin` are
-also updated for `24.0-20261218`.
+The 64-bit camera tuning files (`vendor/lib64/camera/com.qti.sensormodule.{sunny_ov48b2qkc,mcnex_ov8856kc}.bin`
+and `com.qti.tuned.{sunny_ov48b2qkc,mcnex_ov8856kc}.bin`) are updated for `24.0-20261231` (full-FOV 60 fps
+sensor modes, rear AF/HAF/PDAF and sRGB gamma tuning, front black-level/linearization and video denoise).
+The 32-bit `vendor/lib/camera` copies remain stock.
 
-`vendor/etc/thermal-engine.conf` relaxes the thermal limits and scales the LCD action values from `255` to the
-panel raw range (`3350`). The stock QTI lights HAL (`lights.lito`, `android.hardware.lights-service.qti`) is
-excluded because LineageOS builds the lights AIDL HAL from source.
+Unused background services, stock QTI lights HAL, and configs overridden by the device tree
+(`thermal-engine.conf`, `fstab.default`, `WCNSS_qcom_cfg.ini`, `ueventd.rc`) are excluded.
 
 ---
 
 ## Русский
 
-Блобы из штатной прошивки 1.280PO.0686.a, извлечённые скриптами
-[android_device_balmuda_A101BM](https://github.com/glebn2/android_device_balmuda_A101BM).
-Все файлы принадлежат их правообладателям.
+Проприетарные файлы из стоковой прошивки `1.280PO.0686.a` (Android 12) для BALMUDA Phone, предназначены
+для [android_device_balmuda_A101BM](https://github.com/glebn2/android_device_balmuda_A101BM) на LineageOS 24.0.
 
-`vendor/lib/libqcodec2_v4l2codec.so` пропатчена в двоичном виде (коды ошибок при нехватке ресурсов), см.
-примечания [lineage_balmuda_phone](https://github.com/glebn2/lineage_balmuda_phone).
+Библиотеки `vendor/lib64/libqc2audio_swcodec.so` и `vendor/lib/libqc2video_codec.so` пропатчены в двоичном
+виде; подробности — в примечаниях [lineage_balmuda_phone](https://github.com/glebn2/lineage_balmuda_phone).
 
-Файлы основной камеры `vendor/lib64/camera/com.qti.sensormodule.sunny_ov48b2qkc.bin` и
-`com.qti.tuned.sunny_ov48b2qkc.bin` изменены: режим сенсора 4000x3000 60 к/с с полным углом обзора и настройка
-шумоподавления видео для 30/60/120 к/с. Настройка фото не менялась; 32-битные копии в `vendor/lib/camera` штатные.
-Файлы фронтальной камеры `com.qti.sensormodule.mcnex_ov8856kc.bin` и `com.qti.tuned.mcnex_ov8856kc.bin`
-также обновлены для `24.0-20261218`.
+64-битные файлы настройки камер (`vendor/lib64/camera/com.qti.sensormodule.{sunny_ov48b2qkc,mcnex_ov8856kc}.bin`
+и `com.qti.tuned.{sunny_ov48b2qkc,mcnex_ov8856kc}.bin`) обновлены для `24.0-20261231` (режимы 60 к/с с полным
+углом обзора, тюнинг автофокуса и sRGB-гаммы основной камеры, калибровка уровня чёрного и шумоподавления
+фронтальной камеры). 32-битные копии в `vendor/lib/camera` остаются штатными.
 
-В `vendor/etc/thermal-engine.conf` ослаблены тепловые лимиты и пересчитаны значения ограничения яркости LCD из
-`255` в аппаратный диапазон панели (`3350`). Штатный QTI lights HAL (`lights.lito`,
-`android.hardware.lights-service.qti`) исключён, так как LineageOS собирает lights AIDL HAL из исходников.
+Неиспользуемые фоновые сервисы, штатный QTI lights HAL и конфиги, переопределяемые деревом устройства
+(`thermal-engine.conf`, `fstab.default`, `WCNSS_qcom_cfg.ini`, `ueventd.rc`), исключены.

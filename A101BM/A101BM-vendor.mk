@@ -6,7 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/balmuda/A101BM
 
 PRODUCT_COPY_FILES += \
-    vendor/balmuda/A101BM/proprietary/odm/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_V1_0.xml \
     vendor/balmuda/A101BM/proprietary/vendor/app/CACertService/oat/arm64/CACertService.odex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.odex \
     vendor/balmuda/A101BM/proprietary/vendor/app/CACertService/oat/arm64/CACertService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/CACertService/oat/arm64/CACertService.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/app/CneApp/oat/arm64/CneApp.odex:$(TARGET_COPY_OUT_VENDOR)/app/CneApp/oat/arm64/CneApp.odex \
@@ -15,8 +14,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/app/IWlanService/oat/arm64/IWlanService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/IWlanService/oat/arm64/IWlanService.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/app/TimeService/oat/arm64/TimeService.odex:$(TARGET_COPY_OUT_VENDOR)/app/TimeService/oat/arm64/TimeService.odex \
     vendor/balmuda/A101BM/proprietary/vendor/app/TimeService/oat/arm64/TimeService.vdex:$(TARGET_COPY_OUT_VENDOR)/app/TimeService/oat/arm64/TimeService.vdex \
-    vendor/balmuda/A101BM/proprietary/vendor/app/pasrservice/oat/arm64/pasrservice.odex:$(TARGET_COPY_OUT_VENDOR)/app/pasrservice/oat/arm64/pasrservice.odex \
-    vendor/balmuda/A101BM/proprietary/vendor/app/pasrservice/oat/arm64/pasrservice.vdex:$(TARGET_COPY_OUT_VENDOR)/app/pasrservice/oat/arm64/pasrservice.vdex \
     vendor/balmuda/A101BM/proprietary/vendor/etc/ArmHDCP_QTI_Android.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/ArmHDCP_QTI_Android.cfg \
     vendor/balmuda/A101BM/proprietary/vendor/etc/Sweep.wav:$(TARGET_COPY_OUT_VENDOR)/etc/Sweep.wav \
     vendor/balmuda/A101BM/proprietary/vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb \
@@ -63,7 +60,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.00.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.00.pmd \
     vendor/balmuda/A101BM/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.2.0_0.1__3.0.0_0.0__eai_1.00.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.2.0_0.1__3.0.0_0.0__eai_1.00.pmd \
     vendor/balmuda/A101BM/proprietary/vendor/etc/acdbdata/nn_vad_models/fai_3.0.0_0.0_eai_1.00.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_vad_models/fai_3.0.0_0.0_eai_1.00.pmd \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/audio_policy_configuration.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_effects.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.conf \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_io_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_io_policy.conf \
@@ -71,8 +67,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_platform_info_intcodec.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_intcodec.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_platform_info_lagoon_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_lagoon_qrd.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/audio_platform_info_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info_qrd.xml \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/bluetooth_qti_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_qti_audio_policy_configuration.xml \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/cacert_location.pem:$(TARGET_COPY_OUT_VENDOR)/etc/cacert_location.pem \
     vendor/balmuda/A101BM/proprietary/vendor/etc/charger_fstab.qti:$(TARGET_COPY_OUT_VENDOR)/etc/charger_fstab.qti \
     vendor/balmuda/A101BM/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
@@ -111,7 +105,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/default-permissions/com.qualcomm.qti.cne.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default-permissions/com.qualcomm.qti.cne.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/excluded-input-devices.xml:$(TARGET_COPY_OUT_VENDOR)/etc/excluded-input-devices.xml \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/fstab.default:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.default \
     vendor/balmuda/A101BM/proprietary/vendor/etc/ftm_test_config:$(TARGET_COPY_OUT_VENDOR)/etc/ftm_test_config \
     vendor/balmuda/A101BM/proprietary/vendor/etc/ftm_test_config_lito-lagoonmtp-snd-card:$(TARGET_COPY_OUT_VENDOR)/etc/ftm_test_config_lito-lagoonmtp-snd-card \
     vendor/balmuda/A101BM/proprietary/vendor/etc/ftm_test_config_lito-lagoonqrd-snd-card:$(TARGET_COPY_OUT_VENDOR)/etc/ftm_test_config_lito-lagoonqrd-snd-card \
@@ -130,11 +123,8 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@4.1-service-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/ccload.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ccload.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/download_mode.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/download_mode.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/dpmQmiMgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dpmQmiMgr.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/eco_cpu.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/eco_cpu.rc \
@@ -151,46 +141,38 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.embmssl_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.embmssl_server.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.fingerprint.egis.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fingerprint.egis.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.display.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.display.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.leds.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.leds.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.nfc.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.touch.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.kc.vibrator.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.kc.vibrator.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.lito.se.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.lito.se.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qdmastats.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qdmastats.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qti.fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.fm.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/init_thermal-engine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/ipa_fws.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipa_fws.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/ipacm-diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm-diag.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kc_thermal_dynamic_adj.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kc_thermal_dynamic_adj.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kcjlog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kcjlog.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/kcrecovery.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/kcrecovery.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/lcdmonitord.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lcdmonitord.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/lkspad.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lkspad.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/logwork.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/logwork.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/maximize_cpu_load.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/maximize_cpu_load.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/mutualex.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mutualex.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/netmgrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netmgrd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/qdcmss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qdcmss.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/qmipriod.debug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.debug.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/thermal-engine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal-engine.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/thermalmonitord.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermalmonitord.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/tloc_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tloc_daemon.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.display@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.display@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.kcjprop@1.0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.kcjprop@1.0.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.kcjsecurity@1.0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.kcjsecurity@1.0.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.kclight@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.kclight@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.kcwifi@1.0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.kcwifi@1.0.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.powersupply@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.powersupply@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.qalog@1.0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.qalog@1.0.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.sensors@1.0-service-hal2x.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.sensors@1.0-service-hal2x.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.thermalmonitor@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.thermalmonitor@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.kyocera.hardware.touchscreen@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.kyocera.hardware.touchscreen@1.0-service.rc \
@@ -203,15 +185,9 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.fstman@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.fstman@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.limits@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.limits@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.qccvndhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qccvndhal@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.servicetracker@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.servicetracker@1.2-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.soter@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.soter@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.power.pasrmanager@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.power.pasrmanager@1.0-service.rc \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal@1.0-service.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/balmuda/A101BM/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
@@ -338,7 +314,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm.policy \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/qspm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qspm.policy \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/qti-systemd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qti-systemd.policy \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/vendor.qti.hardware.dsp.policy \
     vendor/balmuda/A101BM/proprietary/vendor/etc/seccomp_policy/wfdvndservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdvndservice.policy \
@@ -426,9 +401,7 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/balmuda/A101BM/proprietary/vendor/etc/system_properties.xml:$(TARGET_COPY_OUT_VENDOR)/etc/system_properties.xml \
     vendor/balmuda/A101BM/proprietary/vendor/etc/tas2563_uCDSP_TAS2563.ftcfg:$(TARGET_COPY_OUT_VENDOR)/etc/tas2563_uCDSP_TAS2563.ftcfg \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/balmuda/A101BM/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
-    vendor/balmuda/A101BM/proprietary/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_cfg.ini \
     vendor/balmuda/A101BM/proprietary/vendor/etc/wifi/aoa_cldb_falcon.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/aoa_cldb_falcon.bin \
     vendor/balmuda/A101BM/proprietary/vendor/etc/wifi/aoa_cldb_swl14.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/aoa_cldb_swl14.bin \
     vendor/balmuda/A101BM/proprietary/vendor/etc/wifi/fstman.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/fstman.ini \
@@ -557,7 +530,6 @@ PRODUCT_COPY_FILES += \
     vendor/balmuda/A101BM/proprietary/vendor/radio/qcril_database/upgrade/8_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/8_version_update_ecc_table.sql \
     vendor/balmuda/A101BM/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql \
     vendor/balmuda/A101BM/proprietary/vendor/rfs/rfs_symlinks:$(TARGET_COPY_OUT_VENDOR)/rfs/rfs_symlinks \
-    vendor/balmuda/A101BM/proprietary/vendor/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/ueventd.rc \
     vendor/balmuda/A101BM/proprietary/vendor/usr/idc/pt_mt.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/pt_mt.idc \
     vendor/balmuda/A101BM/proprietary/vendor/usr/keylayout/lito-mtp-snd-card_Button_Jack.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/lito-mtp-snd-card_Button_Jack.kl \
     vendor/balmuda/A101BM/proprietary/vendor/usr/keylayout/qpnp_pon.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/qpnp_pon.kl
@@ -1273,13 +1245,11 @@ PRODUCT_PACKAGES += \
     IWlanService \
     TimeService \
     com.qualcomm.qti.gpudrivers.lito.api30 \
-    pasrservice \
     ATFWD-daemon \
     EgisInlineTest \
     KcCheckAttestationKey \
     KmInstallKeybox \
     StoreKeybox \
-    adpl \
     adsprpcd \
     akscd \
     athdiag \
@@ -1293,8 +1263,6 @@ PRODUCT_PACKAGES += \
     chiofflinepostproctest \
     cnd \
     cnss-daemon \
-    cnss_diag \
-    continuous_cpu_load \
     debugs_diag \
     diag_klog \
     diag_mdlog \
@@ -1336,10 +1304,8 @@ PRODUCT_PACKAGES += \
     vendor.kyocera.hardware.display@1.0-service \
     vendor.kyocera.hardware.kcjprop@1.0-service \
     vendor.kyocera.hardware.kcjsecurity@1.0-service \
-    vendor.kyocera.hardware.kclight@1.0-service \
     vendor.kyocera.hardware.kcwifi@1.0-service \
     vendor.kyocera.hardware.powersupply@1.0-service \
-    vendor.kyocera.hardware.qalog@1.0-service \
     vendor.kyocera.hardware.sensors@1.0-service \
     vendor.kyocera.hardware.thermalmonitor@1.0-service \
     vendor.kyocera.hardware.touchscreen@1.0-service \
@@ -1347,14 +1313,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm@1.0-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.limits@1.0-service \
-    vendor.qti.hardware.qccvndhal@1.0-service \
     vendor.qti.hardware.qseecom@1.0-service \
     vendor.qti.hardware.qteeconnector@1.0-service \
-    vendor.qti.hardware.servicetracker@1.2-service \
-    vendor.qti.hardware.soter@1.0-service \
-    vendor.qti.hardware.tui_comm@1.0-service-qti \
     vendor.qti.media.c2@1.0-service \
-    vendor.qti.power.pasrmanager@1.0-service \
     i2c_diag \
     ims_rtp_daemon \
     imsdatadaemon \
@@ -1377,7 +1338,6 @@ PRODUCT_PACKAGES += \
     init.qti.dcvs \
     init.qti.early_init \
     init.qti.qcv \
-    ipacm-diag \
     irsc_util \
     kc_cpufreq_diag \
     kc_thermal_dynamic_adj \
@@ -1385,8 +1345,6 @@ PRODUCT_PACKAGES += \
     kcdisp_test \
     kchecksum_diag \
     kcjpropcmd \
-    kclight_proc \
-    kclight_test \
     kcpftest_diag \
     kcrecovery \
     kctouch_test \
@@ -1398,12 +1356,10 @@ PRODUCT_PACKAGES += \
     klogdiag \
     ks \
     lcdmonitord \
-    led_diag \
     lkspad \
     loadalgo \
     loc_launcher \
     lowi-server \
-    maximize_cpu_load \
     mlid \
     mm-vidc-omx-test \
     msm_irqbalance \
@@ -1423,7 +1379,6 @@ PRODUCT_PACKAGES += \
     power_off_alarm \
     ppd \
     qca6234-service \
-    qcc-trd \
     qdcmss \
     qmi_test_mt_client_init_instance \
     qmipriod \
@@ -1432,7 +1387,6 @@ PRODUCT_PACKAGES += \
     qrtr-ns \
     qseecom_sample_client \
     qseecomd \
-    qti \
     qtigetprop \
     qtisetprop \
     resetlog_diag \
@@ -1453,12 +1407,9 @@ PRODUCT_PACKAGES += \
     thermal-engine \
     thermalmonitord \
     time_daemon \
-    tloc_daemon \
     ts_diag \
     usb_diag \
     usb_init \
-    vendor.qti.hardware.soter@1.0-provision \
-    vendor.qti.qspmhal@1.0-service \
     vendor_cmd_tool \
     vppservice \
     wdsdaemon \
@@ -1474,7 +1425,6 @@ PRODUCT_PACKAGES += \
     xtwifi-inet-agent
 
 PRODUCT_PACKAGES += \
-    vendor_firmware_wlan_qca_cld_WCNSS_qcom_cfg_ini \
     vendor_lib_libEGL_adreno_so \
     vendor_lib_libGLESv2_adreno_so \
     vendor_lib_libq3dtools_adreno_so \
